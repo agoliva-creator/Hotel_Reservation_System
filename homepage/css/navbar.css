@@ -1,0 +1,120 @@
+/* homepage/css/navbar.css */
+
+/* --- NAVBAR LAYOUT --- */
+.navbar {
+    background: rgba(39, 83, 96, 0.95);
+    width: 100%;
+    height: 80px; /* Fixed Height */
+    position: fixed; 
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+    padding: 0 20px;
+    transition: background 0.3s ease;
+}
+
+/* Inner Container */
+.nav-content {
+    max-width: 1200px; 
+    margin: 0 auto;    
+    height: 100%;      
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- LOGO --- */
+.logo a { 
+    display: flex; 
+    align-items: center; 
+    height: 100%;
+}
+
+/* UPDATED LOGO IMAGE SIZE */
+.logo img {
+    height: 80px; /* Increased from 50px to fill the 80px Navbar */
+    width: auto;  /* Maintains aspect ratio */
+    object-fit: contain;
+    
+}
+
+
+/* --- LINKS (Remains the same) --- */
+.nav-links { 
+    display: flex; 
+    align-items: center; 
+    gap: 30px; 
+}
+
+.nav-links a { 
+    color: rgba(255,255,255,0.9); 
+    font-weight: 500; 
+    font-size: 0.95rem; 
+    text-decoration: none;
+    transition: 0.3s;
+    font-family: 'Poppins', sans-serif;
+}
+
+.nav-links a:hover, .nav-links a.active { 
+    color: #c0a16b; 
+}
+
+.nav-item-highlight {
+    color: #f1c40f !important;
+    font-weight: 600;
+}
+
+/* --- BUTTONS & USER (Remains the same) --- */
+.user-menu, .auth-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: 10px;
+    border-left: 1px solid rgba(255,255,255,0.2);
+    padding-left: 20px;
+}
+
+.user-name {
+    color: white;
+    font-size: 0.9rem;
+}
+
+.btn-nav { 
+    padding: 8px 25px; 
+    border-radius: 50px; 
+    font-weight: 600; 
+    font-size: 0.85rem;
+}
+
+.btn-login { 
+    border: 1px solid rgba(255,255,255,0.4); 
+}
+.btn-login:hover { 
+    background: rgba(255,255,255,0.1); 
+    color: white; 
+}
+
+.btn-signup { 
+    background: #c0a16b; 
+    color: white !important; 
+    border: none; 
+}
+.btn-signup:hover { 
+    background: #a38552; 
+    transform: translateY(-2px);
+}
+
+.btn-logout {
+    border: 1px solid #e74c3c;
+    color: #e74c3c !important;
+}
+.btn-logout:hover {
+    background: #e74c3c;
+    color: white !important;
+}
+
+@media(max-width: 900px) { 
+    .nav-links { display: none; } 
+}

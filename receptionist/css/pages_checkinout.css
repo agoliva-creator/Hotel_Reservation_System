@@ -1,0 +1,111 @@
+/* receptionist/css/pages_checkinout.css */
+
+/* --- LAYOUT --- */
+.page-header { margin-bottom: 25px; }
+.page-header h3 { color: #006064; font-weight: 700; margin: 0; }
+.page-header p { color: #78909c; font-size: 0.9rem; margin-top: 5px; }
+
+/* --- QUICK ACTION SEARCH --- */
+.quick-action-card {
+    background: #00838f;
+    padding: 25px;
+    border-radius: 10px;
+    color: white;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 131, 143, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.qa-title h4 { margin: 0; font-size: 1.2rem; }
+.qa-title p { margin: 5px 0 0; opacity: 0.8; font-size: 0.9rem; }
+
+.qa-form { flex: 1; display: flex; gap: 10px; }
+.qa-input { 
+    flex: 1; 
+    padding: 12px 15px; 
+    border-radius: 6px; 
+    border: none; 
+    font-size: 1rem; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+.qa-input:focus { outline: none; box-shadow: 0 0 0 3px rgba(255,255,255,0.3); }
+
+.qa-btn {
+    background: #fbc02d;
+    color: #333;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.qa-btn:hover { background: #f9a825; transform: translateY(-1px); }
+
+/* --- SECTIONS --- */
+.ops-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.ops-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    border: 1px solid rgba(0,0,0,0.02);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.ops-header {
+    padding: 15px 20px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ops-header h4 { margin: 0; color: #37474f; font-size: 1.1rem; }
+.count-badge { background: #cfd8dc; color: #455a64; padding: 2px 8px; border-radius: 10px; font-size: 0.8rem; font-weight: 700; }
+
+.ops-header.arrival-head { border-left: 5px solid #2e7d32; }
+.ops-header.depart-head { border-left: 5px solid #f57f17; }
+
+/* --- LISTS --- */
+.ops-list { padding: 0; margin: 0; list-style: none; max-height: 500px; overflow-y: auto; }
+
+.ops-item {
+    padding: 15px 20px;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+.ops-item:hover { background: #fafafa; }
+.ops-item:last-child { border-bottom: none; }
+
+.guest-info { display: flex; flex-direction: column; }
+.g-name { font-weight: 700; color: #2c3e50; font-size: 1rem; margin-bottom: 3px; }
+.g-meta { font-size: 0.85rem; color: #78909c; display: flex; gap: 10px; align-items: center; }
+.g-room { background: #eceff1; padding: 2px 6px; border-radius: 4px; font-weight: 600; color: #455a64; }
+
+/* --- BUTTONS --- */
+.btn-op { padding: 8px 16px; border-radius: 6px; border: none; font-weight: 600; cursor: pointer; transition: 0.2s; font-size: 0.9rem; display: flex; align-items: center; gap: 5px; text-decoration: none; }
+
+.btn-in { background: #e8f5e9; color: #2e7d32; border: 1px solid #c8e6c9; }
+.btn-in:hover { background: #2e7d32; color: white; }
+
+.btn-out { background: #fff3e0; color: #ef6c00; border: 1px solid #ffe0b2; }
+.btn-out:hover { background: #ef6c00; color: white; }
+
+/* --- EMPTY STATE --- */
+.empty-state { padding: 40px; text-align: center; color: #b0bec5; }
+.empty-state i { font-size: 2rem; margin-bottom: 10px; display: block; }
+
+@media (max-width: 900px) { .ops-grid { grid-template-columns: 1fr; } .quick-action-card { flex-direction: column; align-items: stretch; } }

@@ -1,0 +1,79 @@
+/* admin/css/pages_view_users.css */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.header-titles h3 { margin: 0; color: #2c3e50; }
+.header-titles p { margin: 5px 0 0; color: #7f8c8d; font-size: 0.9rem; }
+.header-actions { display: flex; gap: 10px; }
+
+.view-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.profile-card {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+/* Profile Sidebar */
+.profile-sidebar {
+    background: #f8f9fa;
+    padding: 40px 20px;
+    text-align: center;
+    border-right: 1px solid #eee;
+}
+
+.profile-img-wrapper {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid #fff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.profile-view-img { width: 100%; height: 100%; object-fit: cover; }
+.user-display-name { font-size: 1.4rem; color: #2c3e50; margin: 10px 0; }
+.join-date { font-size: 0.85rem; color: #95a5a6; margin-top: 15px; }
+
+/* Detail Sections */
+.profile-details { padding: 40px; }
+.detail-section { margin-bottom: 35px; }
+.detail-section h4 { 
+    color: #34495e; 
+    border-bottom: 2px solid #f1f1f1; 
+    padding-bottom: 10px; 
+    margin-bottom: 20px; 
+    font-size: 1rem;
+}
+
+.info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.info-item label { display: block; font-size: 0.75rem; color: #95a5a6; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 5px; }
+.info-item p { font-size: 1rem; color: #2c3e50; font-weight: 600; margin: 0; }
+.full-width { grid-column: span 2; }
+
+/* Badges */
+.role-badge { padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; }
+.role-admin { background: #e3f2fd; color: #0d47a1; }
+.role-receptionist { background: #fff3cd; color: #856404; }
+.role-guest { background: #f5f5f5; color: #333; }
+
+@media (max-width: 768px) {
+    .profile-card { grid-template-columns: 1fr; }
+    .profile-sidebar { border-right: none; border-bottom: 1px solid #eee; }
+}

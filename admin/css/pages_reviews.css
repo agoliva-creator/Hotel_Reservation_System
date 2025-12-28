@@ -1,0 +1,91 @@
+/* admin/css/pages_reviews.css */
+
+/* --- GENERAL --- */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+.page-header h3 { color: #2c3e50; font-weight: 700; margin: 0; }
+
+.avg-rating-badge {
+    background: #f1c40f;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 10px rgba(241, 196, 15, 0.3);
+}
+.avg-rating-badge span { color: #333; }
+
+/* --- FILTERS --- */
+.filters-card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    border: 1px solid rgba(0,0,0,0.02);
+}
+
+.filters-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: flex-end;
+}
+
+.filter-group { display: flex; flex-direction: column; gap: 5px; }
+.filter-label { font-size: 0.85rem; font-weight: 700; color: #2c3e50; text-transform: uppercase; }
+.filter-input, .filter-select { padding: 10px 15px; border: 1px solid #dfe6e9; border-radius: 6px; font-size: 0.95rem; min-width: 150px; background: #fdfdfd; }
+.filter-input:focus, .filter-select:focus { border-color: #3498db; outline: none; }
+
+/* --- BUTTONS --- */
+.btn-primary { background: #275360; color: white; padding: 10px 20px; border-radius: 6px; font-weight: 600; border: none; cursor: pointer; height: 42px; transition: 0.2s; display: inline-flex; align-items: center; gap: 8px; }
+.btn-primary:hover { background: #1e3f48; transform: translateY(-1px); }
+
+.btn-secondary { background: #ecf0f1; color: #2c3e50; padding: 10px 20px; border-radius: 6px; font-weight: 600; border: 1px solid #bdc3c7; cursor: pointer; text-decoration: none; height: 42px; display: inline-flex; align-items: center; transition: 0.2s; }
+.btn-secondary:hover { background: #bdc3c7; }
+
+.btn-icon-delete { background: #fff; color: #e74c3c; border: 1px solid #ffcdd2; padding: 6px 10px; border-radius: 4px; cursor: pointer; transition: 0.2s; }
+.btn-icon-delete:hover { background: #e74c3c; color: white; }
+
+/* --- TABLE --- */
+.table-card { background: white; padding: 5px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); overflow: hidden; }
+.table-responsive { overflow-x: auto; }
+.admin-table { width: 100%; border-collapse: separate; border-spacing: 0 8px; }
+.admin-table th { padding: 12px 15px; text-align: left; color: #95a5a6; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; }
+.admin-table td { padding: 15px; background: white; border-top: 1px solid #f0f0f0; border-bottom: 1px solid #f0f0f0; vertical-align: middle; }
+.admin-table tr td:first-child { border-left: 1px solid #f0f0f0; border-top-left-radius: 8px; border-bottom-left-radius: 8px; }
+.admin-table tr td:last-child { border-right: 1px solid #f0f0f0; border-top-right-radius: 8px; border-bottom-right-radius: 8px; }
+
+/* Specific Content Styles */
+.rating-stars { color: #f1c40f; letter-spacing: 2px; font-size: 0.9rem; }
+
+.comment-text { 
+    font-style: italic; 
+    color: #555; 
+    font-size: 0.95rem; 
+    line-height: 1.5; 
+    max-width: 400px; 
+    display: -webkit-box; 
+    -webkit-line-clamp: 2; 
+    line-clamp: 2; /* Added standard property for compatibility */
+    -webkit-box-orient: vertical; 
+    overflow: hidden; 
+}
+
+.guest-name { font-weight: 700; color: #2c3e50; }
+.room-badge { background: #e0f7fa; color: #006064; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; font-weight: 600; }
+
+/* --- PAGINATION --- */
+.pagination { display: flex; justify-content: center; gap: 5px; margin-top: 20px; }
+.page-link { padding: 8px 14px; border: 1px solid #dfe6e9; background: white; color: #2c3e50; text-decoration: none; border-radius: 6px; font-weight: 600; }
+.page-link.active { background: #275360; color: white; border-color: #275360; }
+
+@media (max-width: 768px) { .filters-form { flex-direction: column; } .filter-input, .filter-select { width: 100%; } }

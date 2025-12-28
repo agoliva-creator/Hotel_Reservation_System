@@ -1,0 +1,41 @@
+/* admin/css/pages_view_reviews.css */
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #f1c40f;
+    --radius: 12px;
+}
+
+.review-grid { display: grid; grid-template-columns: 320px 1fr; gap: 30px; }
+
+.score-circle {
+    width: 65px; height: 65px;
+    background: var(--accent-color);
+    color: #fff;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem; font-weight: 800;
+    box-shadow: 0 4px 15px rgba(241, 196, 15, 0.3);
+}
+
+.comment-quote {
+    position: relative;
+    background: #fcfcfc;
+    padding: 30px;
+    border-radius: var(--radius);
+    border-left: 5px solid var(--accent-color);
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #444;
+}
+
+.comment-quote::after {
+    content: "\f10e";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    position: absolute;
+    bottom: 10px; right: 20px;
+    font-size: 2rem; color: rgba(0,0,0,0.03);
+}
+
+.table-avatar { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+.room-tag { background: #eef2f3; padding: 4px 10px; border-radius: 5px; font-weight: 600; font-size: 0.85rem; }
